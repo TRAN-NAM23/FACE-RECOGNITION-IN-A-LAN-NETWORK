@@ -1,0 +1,12 @@
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\bin\Debug\net9.0\FaceLib.deps.json
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\bin\Debug\net9.0\FaceLib.dll
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\bin\Debug\net9.0\FaceLib.pdb
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\obj\Debug\net9.0\FaceLib.csproj.AssemblyReference.cache
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\obj\Debug\net9.0\FaceLib.GeneratedMSBuildEditorConfig.editorconfig
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\obj\Debug\net9.0\FaceLib.AssemblyInfoInputs.cache
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\obj\Debug\net9.0\FaceLib.AssemblyInfo.cs
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\obj\Debug\net9.0\FaceLib.csproj.CoreCompileInputs.cache
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\obj\Debug\net9.0\FaceLib.dll
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\obj\Debug\net9.0\refint\FaceLib.dll
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\obj\Debug\net9.0\FaceLib.pdb
+E:\BaitaplonLTM\BAITAPLONLTM\FaceLib\obj\Debug\net9.0\ref\FaceLib.dll

@@ -1,0 +1,8 @@
+1|nam|C:\Users\ACER\Downloads\BaitaplonLTM\BAITAPLONLTM\FaceServer\users_data\users_data\model_1.xml
+2|nhân|C:\Users\ACER\Downloads\BaitaplonLTM\BAITAPLONLTM\FaceServer\users_data\users_data\model_2.xml
+3|Nam|C:\Users\ACER\Downloads\BaitaplonLTM\BAITAPLONLTM\FaceServer\users_data\model_3.xml
+4|Nam_1|C:\Users\ACER\Downloads\BaitaplonLTM\BAITAPLONLTM\FaceServer\users_data\model_4.xml
+5|Nam2|C:\Users\ACER\Downloads\BaitaplonLTM\BAITAPLONLTM\FaceServer\users_data\model_5.xml
+6|Nam2_1|C:\Users\ACER\Downloads\BaitaplonLTM\BAITAPLONLTM\FaceServer\users_data\model_6.xml
+7|Nam2_2|C:\Users\ACER\Downloads\BaitaplonLTM\BAITAPLONLTM\FaceServer\users_data\model_7.xml
+8|Nam3|C:\Users\ACER\Downloads\BaitaplonLTM\BAITAPLONLTM\FaceServer\users_data\model_8.xml
